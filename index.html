@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Układ strony</title>
+    <style>
+        *{box-sizing:border-box}
+        body{font-family: Arial, Helvetica, sans-serif;margin:0}
+        .block{border:1px solid #000;background:#fff}
+
+        header.site-header{
+            height:80px;
+            display:flex;
+            align-items:center;
+            justify-content:center
+        }
+        .image-section{
+            height:60px;
+            display:flex;
+            align-items:center;
+            justify-content:center
+        }
+
+
+        main.site-main{
+            display:flex;
+            }
+        .left-col{width:28%;
+            min-width:160px;
+            }
+        .right-col{flex:1;display:flex;flex-direction:column;}
+
+        .right-col .right-nav{height:80px;display:flex;align-items:center;justify-content:center}
+        .right-col .right-section{flex:1;display:flex;align-items:center;justify-content:center}
+
+        footer.site-footer{height:70px;display:flex;align-items:center;justify-content:center}
+
+     
+        header.site-header.block{background:#F5F0E1}
+        .image-section.block{background:#F8F8F8}
+        .left-col.block{background:#FFFFFF}
+        .right-col .right-nav.block{background:#EFEFEF}
+        .right-col .right-section.block{background:#FFFFFF}
+        footer.site-footer.block{background:#EFEFEF}
+
+
+        @media (max-width:700px){
+            main.site-main{flex-direction:column}
+            .left-col{width:100%}
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header block">
+        <h1>Blok nagłówkowy</h1>
+    </header>
+
+    <section class="image-section block">
+        Blok sekcji obrazów
+    </section>
+
+    <main class="site-main">
+        <aside class="left-col block">
+            Blok sekcji lewej
+        </aside>
+
+        <section class="right-col">
+            <div class="right-nav block">Blok nawigacyjny</div>
+            <div class="right-section block">Blok sekcji prawej</div>
+        </section>
+    </main>
+
+    <footer class="site-footer block">
+        Blok stopki
+    </footer>
+</body>
+</html>
